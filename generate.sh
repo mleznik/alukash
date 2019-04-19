@@ -3,21 +3,18 @@
 prefix=""
 
 echo "$(cat pre.html)"
+
 cd images
-mkdir thumbs
-mogrify -format jpg -thumbnail 400 -path thumbs '*.jpg'
 
 for filename in *.jpg; do
     echo "
-<div class='col-md-4 galleryitem mb-4'>
-    <a href=\"${prefix}images/${filename}\">
-        <div class='card'>
-            <div style='background-image:url(\"${prefix}images/thumbs/${filename}\")' class='card-img-top'></div>
-        </div>
-    </a>
-</div>"
+    <article class="col-6 col-12-xsmall work-item">
+        <a href="images/fulls/${filename}" class="image fit thumb"><img src="images/thumbs/${filename}" alt="" /></a>
+        <h3>Magna sed consequat tempus</h3>
+        <p>Lorem ipsum dolor sit amet nisl sed nullam feugiat.</p>
+    </article>"
 done
 
-cd ..
+cd ../..
 
 echo "$(cat post.html)"
