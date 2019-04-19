@@ -1,5 +1,12 @@
-image: alpine:latest
-
+prepare:
+  image: alpine
+  script:
+  - apk add -U bash
+  - bash generate.sh > index.html
+  artifacts:
+    paths:
+    - index.html
+    
 pages:
   stage: deploy
   script:
