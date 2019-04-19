@@ -15,6 +15,6 @@ for filename in *.jpg; do
     </article>"
 done
 
-cd ../..
+cd ..
 
 echo "$(cat post.html)"
