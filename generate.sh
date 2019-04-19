@@ -2,7 +2,7 @@
 
 echo "$(cat pre.html)"
 
-cd images/fulls
+cd images/thumbs
 
 for filename in *.jpg; do
     echo "  <article class="col-6 col-12-xsmall work-item">
