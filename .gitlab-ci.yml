@@ -6,6 +6,7 @@ prepare:
   artifacts:
     paths:
     - index.html
+    - images/thumbs
     
 pages:
   stage: deploy
