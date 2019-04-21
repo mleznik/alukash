@@ -1,7 +1,7 @@
 prepare:
   image: alpine
   script:
-  - apk add -U bash
+  - apk add -U bash imagemagick
   - bash generate.sh > index.html
   artifacts:
     paths:
