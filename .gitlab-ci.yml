@@ -7,7 +7,6 @@ prepare:
     paths:
     - index.html
     - images/thumbs
-  when: manual
     
 pages:
   stage: deploy
@@ -20,4 +19,3 @@ pages:
     - public
   only:
   - master
-  when: manual
