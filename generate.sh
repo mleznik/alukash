@@ -2,9 +2,11 @@
 
 echo "$(cat pre.html)"
 
-cd images/thumbs
+cd images
+mkdir thumbs
+mogrify -format jpg -resize 50% -path thumbs './fulls/*.jpg'
 
-cat ../../info.csv | while IFS=";" read filename engname engdesc rusname rusdesc
+cat ../info.csv | while IFS=";" read filename engname engdesc rusname rusdesc
 do
     echo "  <article class=\"col-6 col-12-xsmall work-item\">
                 <a href=\"images/fulls/$filename\" class=\"image fit thumb\"><img src=\"images/thumbs/$filename\" alt=\"\" /></a>
@@ -16,7 +18,7 @@ do
             </article>"
 done
 
-cd ../..
+cd ..
 
 echo "$(cat post.html)"
 
