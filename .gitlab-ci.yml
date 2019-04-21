@@ -3,6 +3,7 @@ prepare:
   script:
   - apk add -U bash imagemagick
   - bash generate.sh > index.html
+  - bash generate_ru.sh > index_ru.html
   artifacts:
     paths:
     - index.html
