@@ -4,7 +4,8 @@ echo "$(cat pre.html)"
 
 cd images
 mkdir thumbs
-mogrify -format jpg -resize 50% -path thumbs './full/*.jpg'
+mogrify  -format gif -path thumbs -thumbnail 300x300 *.jpg
+# mogrify -format jpg -resize 50% -path thumbs './full/*.jpg'
 
 cat ../info.csv | while IFS=";" read filename engname engdesc rusname rusdesc
 do
