@@ -2,10 +2,18 @@
 
 echo "$(cat pre.html)"
 
+echo "Current Directory:"
+pwd
+
 cd images
 mkdir thumbs
+echo "Current Directory:"
+pwd
 #mogrify  -format jpg -path thumbs -thumbnail 300x300 *.jpg
 mogrify '.images/full/*.jpg' -format jpg -resize 50% -path '.images/thumbs' 
+
+echo "Current Directory:"
+pwd
 
 cat ../info.csv | while IFS=";" read filename engname engdesc rusname rusdesc
 do
