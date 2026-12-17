@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anatolii Lukash — Oil paintings</title>
+  <meta name="description" content="Explore paintings by Saint Petersburg artist Anatolii Lukash, from the canals of his home city to the shores of Sicily.">
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="alternate" hreflang="ru" href="index_ru.html">
+  <link rel="icon" href="images/misc/brush.ico">
+  <link rel="stylesheet" href="assets/atelier.css">
+  <script defer src="assets/paintings.js"></script>
+  <script defer src="assets/atelier.js"></script>
+</head>
+<body id="top">
+  <header>
+    <a class="signature" href="#top">Anatolii Lukash</a>
+    <nav>
+      <a href="#paintings">Paintings</a>
+      <a href="#biography"><i>Biography</i></a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="languages">
+      <a lang="en" href="index.html" aria-label="English" aria-current="page">EN</a> /
+      <a lang="ru" href="index_ru.html" aria-label="Русский">RU</a>
+    </div>
+  </header>
+  <main>
+    <section class="intro">
+      <div>
+        <span class="label">Saint Petersburg &nbsp; · &nbsp; Russia</span>
+        <h1>Anatolii<br><i>Lukash</i></h1>
+        <p>From the canals of Saint Petersburg to the shores of Sicily, a life in oil paintings.</p>
+        <a class="label explore" href="#paintings">Explore the paintings &nbsp; <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12h22m-6-6 6 6-6 6"/></svg></a>
+      </div>
+      <figure>
+        <a class="large" data-id="26" href="images/atelier/26.webp">
+          <img width="1200" height="899" src="images/atelier/26.webp" fetchpriority="high" alt="Summer. Beach in Sicily">
+        </a>
+        <a class="postcard" data-id="19" href="images/atelier/19.webp">
+          <img width="800" height="1137" src="images/atelier/19.webp" alt="Kabardinka. By the sea">
+        </a>
+        <figcaption>Summer. Beach in Sicily &nbsp; / &nbsp; 2016</figcaption>
+      </figure>
+    </section>
+    <section id="biography">
+      <figure class="portrait">
+        <img src="images/misc/bg.jpg" width="785" height="896" alt="Anatolii Lukash standing beside his paintings">
+      </figure>
+      <div>
+        <span class="label">01 &nbsp; / &nbsp; Biography</span>
+        <h2>The artist</h2>
+        <p>Anatolii Lukash studied at the Samokysh Art School in Simferopol. In 1985 he graduated from the Repin Institute of Painting, Sculpture and Architecture in Saint Petersburg, where he studied in the studio of A. Mylnikov.</p>
+        <p>A member of the Saint Petersburg Artists’ Union, he has paintings in private collections in Russia, Finland, Sweden, France, Italy, Germany, the Netherlands, Japan, China and the United States.</p>
+      </div>
+    </section>
+    <section id="paintings">
+      <span class="label">02 &nbsp; / &nbsp; Collection</span>
+      <div class="toolbar">
+        <h2>Paintings</h2>
+        <div class="filters" role="group" aria-label="Filter paintings">
+          <button data-group="all" aria-pressed="true">All</button>
+          <button data-group="city">Cityscapes</button>
+          <button data-group="land">Countryside</button>
+          <button data-group="coast">Coast</button>
+          <button data-group="people">People</button>
+        </div>
+      </div>
+      <div id="gallery"></div>
+      <noscript>Enable JavaScript to browse the collection.</noscript>
+    </section>
+    <section id="contact">
+      <span class="label">03 &nbsp; / &nbsp; Contact</span>
+      <h2><a href="https://www.instagram.com/alukashart/" target="_blank" rel="noopener noreferrer">Instagram · @alukashart <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h2>
+      <p>Saint Petersburg, Russia</p>
+    </section>
+  </main>
+  <footer>© Anatolii Lukash <a href="#top">Back to top <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22V2m-8 8 8-8 8 8"/></svg></a></footer>
+  <dialog aria-labelledby="title">
+    <form method="dialog"><button aria-label="Close">×</button></form>
+    <a id="original" target="_blank" rel="noopener" aria-label="Open original image"><img alt=""></a>
+    <div class="controls">
+      <button id="prev" aria-label="Previous painting"><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12H2m8-8-8 8 8 8"/></svg></button>
+      <div aria-live="polite"><h2 id="title"></h2><div id="details"></div></div>
+      <button id="next" aria-label="Next painting"><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h20m-8-8 8 8-8 8"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>
