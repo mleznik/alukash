@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Anatolii Lukash</title>
+  <rect width="64" height="64" rx="12" fill="#953f25"/>
+  <g fill="#f2ecde">
+    <path fill-rule="evenodd" d="M4 51v-3c3 0 4-1 6-6l12-30h4l12 32q1 4 5 4v3H25v-3q6 0 4-5l-2-5H15l-2 6q-1 4 5 4v3Zm12.5-17h9L21 22Z"/>
+    <path d="M33 13h20v3q-6 0-6 4v27h3c5 0 6-3 8-9h3l-2 13H39V20q0-4-6-4Z"/>
+  </g>
+</svg>
