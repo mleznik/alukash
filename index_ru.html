@@ -2,90 +2,13 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Анатолий Лукаш — Живопись</title>
-  <meta name="description" content="Картины петербургского художника Анатолия Лукаша. От каналов Петербурга до берегов Сицилии.">
-  <link rel="alternate" hreflang="en" href="index.html">
-  <link rel="alternate" hreflang="ru" href="index_ru.html">
-  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
-  <link rel="stylesheet" href="assets/atelier.css">
-  <script defer src="assets/paintings.js"></script>
-  <script defer src="assets/atelier.js"></script>
+  <link rel="canonical" href="ru/">
+  <script>
+    const page = location.protocol === 'file:' ? 'ru/index.html' : 'ru/';
+    location.replace(page + location.search + location.hash);
+  </script>
+  <noscript><meta http-equiv="refresh" content="0;url=ru/index.html"></noscript>
 </head>
-<body id="top">
-  <header>
-    <a class="signature" href="#top">Анатолий Лукаш</a>
-    <nav>
-      <a href="#paintings">Картины</a>
-      <a href="#biography"><i>Биография</i></a>
-      <a href="#contact">Контакт</a>
-    </nav>
-    <div class="languages">
-      <a lang="en" href="index.html" aria-label="English">EN</a> /
-      <a lang="ru" href="index_ru.html" aria-label="Русский" aria-current="page">RU</a>
-    </div>
-  </header>
-  <main>
-    <section class="intro">
-      <div>
-        <span class="label">Санкт-Петербург &nbsp; · &nbsp; Россия</span>
-        <h1>Анатолий<br><i>Лукаш</i></h1>
-        <p>От каналов Петербурга до берегов Сицилии — жизнь в картинах.</p>
-        <a class="label explore" href="#paintings">Смотреть картины &nbsp; <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12h22m-6-6 6 6-6 6"/></svg></a>
-      </div>
-      <figure>
-        <a class="large" data-id="26" href="images/atelier/26.webp">
-          <img width="1200" height="899" src="images/atelier/26.webp" fetchpriority="high" alt="Лето. Пляж на Сицилии">
-        </a>
-        <a class="postcard" data-id="19" href="images/atelier/19.webp">
-          <img width="800" height="1137" src="images/atelier/19.webp" alt="Кабардинка. У моря">
-        </a>
-        <figcaption>Лето. Пляж на Сицилии &nbsp; / &nbsp; 2016</figcaption>
-      </figure>
-    </section>
-    <section id="biography">
-      <figure class="portrait">
-        <img src="images/misc/bg.jpg" width="785" height="896" alt="Анатолий Лукаш рядом со своими картинами">
-      </figure>
-      <div>
-        <span class="label">01 &nbsp; / &nbsp; Биография</span>
-        <h2>О художнике</h2>
-        <p>Анатолий Лукаш окончил Симферопольское художественное училище имени Н. С. Самокиша, а в 1985 году — факультет живописи Института живописи, скульптуры и архитектуры имени И. Е. Репина, мастерскую профессора А. А. Мыльникова.</p>
-        <p>Член Союза художников России. Его работы находятся в частных собраниях в России, Финляндии, Швеции, Франции, Италии, Германии, Нидерландах, Японии, Китае и США.</p>
-      </div>
-    </section>
-    <section id="paintings">
-      <span class="label">02 &nbsp; / &nbsp; Коллекция</span>
-      <div class="toolbar">
-        <h2>Картины</h2>
-        <div class="filters" role="group" aria-label="Фильтр картин">
-          <button data-group="all" aria-pressed="true">Все</button>
-          <button data-group="city">Город</button>
-          <button data-group="land">За городом</button>
-          <button data-group="coast">Побережье</button>
-          <button data-group="people">Люди</button>
-        </div>
-      </div>
-      <div id="gallery"></div>
-      <noscript>Для просмотра коллекции включите JavaScript.</noscript>
-    </section>
-    <section id="contact">
-      <span class="label">03 &nbsp; / &nbsp; Контакт</span>
-      <h2><a href="https://www.instagram.com/alukashart/" target="_blank" rel="noopener noreferrer">Instagram · @alukashart <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h2>
-      <p>Санкт-Петербург, Россия</p>
-    </section>
-  </main>
-  <footer>© Анатолий Лукаш <a href="#top">Наверх <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22V2m-8 8 8-8 8 8"/></svg></a></footer>
-  <dialog aria-labelledby="title">
-    <form method="dialog"><button aria-label="Закрыть">×</button></form>
-    <a id="original" target="_blank" rel="noopener" aria-label="Открыть оригинал"><img alt=""></a>
-    <div class="controls">
-      <button id="prev" aria-label="Предыдущая картина"><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12H2m8-8-8 8 8 8"/></svg></button>
-      <div aria-live="polite"><h2 id="title"></h2><div id="details"></div></div>
-      <button id="next" aria-label="Следующая картина"><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h20m-8-8 8 8-8 8"/></svg></button>
-    </div>
-  </dialog>
-</body>
+<body><a href="ru/index.html">Перейти в галерею</a></body>
 </html>

@@ -1,9 +1,21 @@
+// Local previews need an explicit filename. Hosted pages use the directory URL.
+if (location.protocol === 'file:') {
+  for (const link of document.querySelectorAll('.languages a')) {
+    link.href += 'index.html';
+  }
+} else if (location.pathname.endsWith('/index.html')) {
+  const home = new URL(location.href);
+  home.pathname = home.pathname.slice(0, -'index.html'.length);
+  history.replaceState(history.state, '', home);
+}
+
 const language = document.documentElement.lang;
 const russian = language === 'ru';
 const materials = russian
   ? { canvas: 'Холст, масло', hardboard: 'Оргалит, масло', cardboard: 'Картон, масло' }
   : { canvas: 'Oil on canvas', hardboard: 'Oil on hardboard', cardboard: 'Oil on cardboard' };
 
+const images = new URL('../images/', document.currentScript.src);
 const gallery = document.querySelector('#gallery');
 const filters = document.querySelectorAll('[data-group]');
 const viewer = document.querySelector('dialog');
@@ -14,7 +26,7 @@ let sequence = paintings;
 let position = 0;
 
 function full(work) {
-  return 'images/full/' + encodeURIComponent(work.file);
+  return new URL('full/' + encodeURIComponent(work.file), images).href;
 }
 
 function card(work) {
@@ -23,7 +35,7 @@ function card(work) {
   link.dataset.id = work.id;
   const preview = new Image(work.width, work.height);
   preview.loading = 'lazy';
-  preview.src = 'images/atelier/' + work.id + '.webp';
+  preview.src = new URL('atelier/' + work.id + '.webp', images).href;
   preview.alt = '';
   const caption = document.createElement('small');
   caption.textContent = work.year + '  /  ' + materials[work.support];
